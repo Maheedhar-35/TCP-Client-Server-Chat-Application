@@ -132,6 +132,3 @@ You: exit
 -   Add authentication and encrypted communication.
 -   Move the server IP address and port into configurable settings.
 
-## License
-
-Add a license here if you intend to publish or distribute this project.
